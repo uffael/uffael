@@ -56,6 +56,7 @@ conclusão antes da evidência.
 ### Projetos
 
 - [**sectools**](https://github.com/uffael/sectools) — kit defensivo em Python: scanner web, caça a RAT e honeypot · Python
+- [**atalaia**](https://github.com/uffael/atalaia) — monitor de superfície de ataque com trava de escopo: recon, fuzzing benigno, score de risco e diff contínuo · Python
 - [**detection-as-code**](https://github.com/uffael/detection-as-code) — regras Sigma mapeadas ao MITRE ATT&CK, testadas contra eventos sintéticos · Sigma · Python
 - [**security-log-analytics**](https://github.com/uffael/security-log-analytics) — detecção de força bruta, varreduras, SQLi e XSS em logs, com relatório JSON/CSV · Python
 - [**bug-bounty-pentest-playbook**](https://github.com/uffael/bug-bounty-pentest-playbook) — metodologia, checklists OWASP e modelos de relatório para testes autorizados
