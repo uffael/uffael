@@ -1,59 +1,60 @@
 <div align="center">
 
-# Rafael Santos
+<img src="assets/banner.svg" alt="Rafael Santos — Cibersegurança e Dados" width="100%"/>
 
-### Cibersegurança · Pentest · Bug Bounty · Dados
-
-Analista de Infraestrutura Jr. e estudante de Ciência da Computação, construindo
-portfólio em segurança ofensiva autorizada, defesa e análise de dados.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rafael%20Santos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaelsantos22-/)
-[![GitHub](https://img.shields.io/badge/GitHub-uffael-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uffael)
-[![X](https://img.shields.io/badge/X-uffael-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/uffael)
+[![Seguidores](https://img.shields.io/github/followers/uffael?style=for-the-badge&logo=github&label=SEGUIDORES&color=c8102e&labelColor=0a0a0c)](https://github.com/uffael?tab=followers)
+[![Repositórios](https://img.shields.io/badge/REPOSITÓRIOS-PORTFÓLIO-c8102e?style=for-the-badge&logo=github&labelColor=0a0a0c)](https://github.com/uffael?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-RAFAEL%20SANTOS-c8102e?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0c)](https://www.linkedin.com/in/rafaelsantos22-/)
 
 </div>
 
----
+## `> whoami`
 
-## Foco atual
+Analista de Infraestrutura Jr. e estudante de Ciência da Computação.
+Trabalho com bancos de dados, automação e suporte a data center — e construo
+meu caminho em **cibersegurança ofensiva autorizada** e **análise de dados**.
 
-- **Pentest e bug bounty** — metodologia, reconhecimento e testes somente em
-  escopo autorizado, laboratórios e programas públicos.
-- **Blue team** — detecção, triagem de incidentes, honeypots e análise de logs.
-- **Dados aplicados à segurança** — SQL, Python e dashboards para transformar
-  logs e métricas de infraestrutura em decisão.
+Na escuridão dos logs, sempre há um sinal. Meu trabalho é encontrá-lo antes
+que ele vire incidente.
 
-> Segurança se pratica com autorização, escopo definido e evidência bem
-> documentada. Nada de testar sistema de terceiro sem permissão.
+> [!CAUTION]
+> Segurança se pratica com autorização e escopo definido. Nada aqui é
+> testado em sistema de terceiro sem permissão.
 
-## Projetos em destaque
+## `> missão_atual`
 
-| Projeto | O que demonstra | Stack |
+- **Pentest & bug bounty** — metodologia, reconhecimento e testes em
+  laboratórios e programas com escopo público
+- **Blue team** — detecção, triagem, honeypots e análise de logs
+- **Dados aplicados à segurança** — SQL e Python transformando log bruto
+  em decisão
+
+## `> arsenal`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,linux,bash,docker,git,mysql,java,angular,vscode&theme=dark" alt="Python, Linux, Bash, Docker, Git, MySQL, Java, Angular e VS Code"/>
+
+![SQL](https://img.shields.io/badge/SQL-c8102e?style=flat-square&labelColor=0a0a0c)
+![Power BI](https://img.shields.io/badge/POWER%20BI-c8102e?style=flat-square&labelColor=0a0a0c)
+![Pentest](https://img.shields.io/badge/PENTEST-c8102e?style=flat-square&labelColor=0a0a0c)
+![Bug Bounty](https://img.shields.io/badge/BUG%20BOUNTY-c8102e?style=flat-square&labelColor=0a0a0c)
+![Blue Team](https://img.shields.io/badge/BLUE%20TEAM-c8102e?style=flat-square&labelColor=0a0a0c)
+
+</div>
+
+## `> projetos`
+
+| Projeto | Missão | Stack |
 |---|---|---|
-| [security-log-analytics](https://github.com/uffael/security-log-analytics) | Detecção de força bruta, varreduras e padrões de ataque em logs, com relatório em JSON/CSV | Python |
-| [bug-bounty-pentest-playbook](https://github.com/uffael/bug-bounty-pentest-playbook) | Metodologia, checklists e modelos de relatório para testes autorizados | Markdown · OWASP |
-| [DataCenterOS](https://github.com/uffael/DataCenterOS) | Painel para dados, rede e infraestrutura de data center | Python · Streamlit · Pandas |
-
-## Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-
-## Trajetória
-
-- Infraestrutura, bancos de dados e automação com SQL no dia a dia.
-- Estudos contínuos em ethical hacking, pentest prático e análise de dados.
-- Ciência da Computação em andamento.
+| [**security-log-analytics**](https://github.com/uffael/security-log-analytics) | Detectar força bruta, varreduras, SQLi e XSS em logs, com relatório JSON/CSV | Python |
+| [**bug-bounty-pentest-playbook**](https://github.com/uffael/bug-bounty-pentest-playbook) | Metodologia, checklists OWASP e modelos de relatório para testes autorizados | Markdown |
+| [**DataCenterOS**](https://github.com/uffael/DataCenterOS) | Painel de dados, rede e infraestrutura de data center | Python · Streamlit |
 
 <div align="center">
 
 **Brasil** · Aberto a conectar com quem trabalha com segurança e dados.
+
+`> exit 0`
 
 </div>
