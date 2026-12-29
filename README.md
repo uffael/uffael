@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Rafael Santos — Cibersegurança e Dados" width="100%"/>
+<img src="assets/batman-banner.svg" alt="Emblema Batman em preto e branco" width="100%"/>
 
 [![Seguidores](https://img.shields.io/github/followers/uffael?style=flat-square&logo=github&label=SEGUIDORES&color=0a0a0c&labelColor=0a0a0c&logoColor=c8102e)](https://github.com/uffael?tab=followers)
 [![Repositórios](https://img.shields.io/badge/REPOSITÓRIOS-PORTFÓLIO-0a0a0c?style=flat-square&logo=github&logoColor=c8102e&labelColor=0a0a0c)](https://github.com/uffael?tab=repositories)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-RAFAEL%20SANTOS-0a0a0c?style=flat-square&logo=linkedin&logoColor=c8102e&labelColor=0a0a0c)](https://www.linkedin.com/in/rafaelsantos22-/)
 
-<img src="assets/batman-banner.svg" alt="Emblema Batman em preto e branco" width="100%"/>
 
 </div>
 
