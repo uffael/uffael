@@ -2,9 +2,11 @@
 
 <img src="assets/banner.svg" alt="Rafael Santos — Cibersegurança e Dados" width="100%"/>
 
-[![Seguidores](https://img.shields.io/github/followers/uffael?style=for-the-badge&logo=github&label=SEGUIDORES&color=c8102e&labelColor=0a0a0c)](https://github.com/uffael?tab=followers)
-[![Repositórios](https://img.shields.io/badge/REPOSITÓRIOS-PORTFÓLIO-c8102e?style=for-the-badge&logo=github&labelColor=0a0a0c)](https://github.com/uffael?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-RAFAEL%20SANTOS-c8102e?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0c)](https://www.linkedin.com/in/rafaelsantos22-/)
+[![Seguidores](https://img.shields.io/github/followers/uffael?style=flat-square&logo=github&label=SEGUIDORES&color=0a0a0c&labelColor=0a0a0c&logoColor=c8102e)](https://github.com/uffael?tab=followers)
+[![Repositórios](https://img.shields.io/badge/REPOSITÓRIOS-PORTFÓLIO-0a0a0c?style=flat-square&logo=github&logoColor=c8102e&labelColor=0a0a0c)](https://github.com/uffael?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-RAFAEL%20SANTOS-0a0a0c?style=flat-square&logo=linkedin&logoColor=c8102e&labelColor=0a0a0c)](https://www.linkedin.com/in/rafaelsantos22-/)
+
+<img src="assets/batman-banner.svg" alt="Emblema Batman em preto e branco" width="100%"/>
 
 </div>
 
@@ -33,13 +35,7 @@ que ele vire incidente.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,linux,bash,docker,git,mysql,java,angular,vscode&theme=dark" alt="Python, Linux, Bash, Docker, Git, MySQL, Java, Angular e VS Code"/>
-
-![SQL](https://img.shields.io/badge/SQL-c8102e?style=flat-square&labelColor=0a0a0c)
-![Power BI](https://img.shields.io/badge/POWER%20BI-c8102e?style=flat-square&labelColor=0a0a0c)
-![Pentest](https://img.shields.io/badge/PENTEST-c8102e?style=flat-square&labelColor=0a0a0c)
-![Bug Bounty](https://img.shields.io/badge/BUG%20BOUNTY-c8102e?style=flat-square&labelColor=0a0a0c)
-![Blue Team](https://img.shields.io/badge/BLUE%20TEAM-c8102e?style=flat-square&labelColor=0a0a0c)
+<img src="assets/arsenal.svg" alt="Arsenal: Python, Linux, Bash, Docker, Git, MySQL, Java, Angular, VS Code, SQL, Power BI, Pentest, Bug Bounty e Blue Team" width="100%"/>
 
 </div>
 
