@@ -65,7 +65,7 @@ conclusão antes da evidência.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,docker,angular,java,js,terraform,aws,git,kubernetes,linux,windows&theme=dark" alt="Python, Docker, Angular, Java, JavaScript, Terraform, AWS, Git, Kubernetes, Linux e Windows" />
+<img src="https://skillicons.dev/icons?i=python,docker,angular,java,js,terraform,aws,git,kubernetes,linux,kali,windows&theme=dark" alt="Python, Docker, Angular, Java, JavaScript, Terraform, AWS, Git, Kubernetes, Linux, Kali Linux e Windows" />
 
 **Pentest · Bug Bounty · Blue Team · Análise de Dados**
 
