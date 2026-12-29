@@ -1,55 +1,72 @@
 <div align="center">
 
-<img src="assets/batman-banner.svg" alt="Emblema Batman em preto e branco" width="90%"/>
+<img src="assets/header.svg" alt="Observe. Detecte. Encontre o sinal" width="100%"/>
 
-[![Seguidores](https://img.shields.io/github/followers/uffael?style=flat-square&logo=github&label=SEGUIDORES&color=0a0a0c&labelColor=0a0a0c&logoColor=c8102e)](https://github.com/uffael?tab=followers)
-[![Repositórios](https://img.shields.io/badge/REPOSITÓRIOS-PORTFÓLIO-0a0a0c?style=flat-square&logo=github&logoColor=c8102e&labelColor=0a0a0c)](https://github.com/uffael?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-RAFAEL%20SANTOS-0a0a0c?style=flat-square&logo=linkedin&logoColor=c8102e&labelColor=0a0a0c)](https://www.linkedin.com/in/rafaelsantos22-/)
+Transformando logs e dados brutos em sinais de segurança. Atualmente
+mergulhando em **pentest**, **bug bounty** e **análise de dados** — criado
+para observar, detectar e responder.
 
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONECTAR-050505?style=flat-square&logo=linkedin&logoColor=white&labelColor=050505)](https://www.linkedin.com/in/rafaelsantos22-/)
+[![GitHub](https://img.shields.io/badge/GITHUB-SEGUIR-050505?style=flat-square&logo=github&logoColor=white&labelColor=050505)](https://github.com/uffael)
+[![X](https://img.shields.io/badge/X-UFFAEL-050505?style=flat-square&logo=x&logoColor=white&labelColor=050505)](https://twitter.com/uffael)
+
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 </div>
 
-## `> whoami`
+<table>
+<tr>
+<td width="72%" valign="top">
+
+`HEY, IT'S ME RAFAEL`
+
+### Cibersegurança & Dados
 
 Analista de Infraestrutura Jr. e estudante de Ciência da Computação.
-Trabalho com bancos de dados, automação e suporte a data center — e construo
-meu caminho em **cibersegurança ofensiva autorizada** e **análise de dados**.
+Trabalho com bancos de dados, automação e data center, e construo meu
+caminho em segurança ofensiva autorizada e análise de dados.
 
-Na escuridão dos logs, sempre há um sinal. Meu trabalho é encontrá-lo antes
-que ele vire incidente.
+Meu foco é simples: encontrar a falha antes que ela vire incidente —
+sempre com autorização, escopo definido e evidência bem documentada.
 
-> [!CAUTION]
-> Segurança se pratica com autorização e escopo definido. Nada aqui é
-> testado em sistema de terceiro sem permissão.
-
-## `> missão_atual`
-
-- **Pentest & bug bounty** — metodologia, reconhecimento e testes em
-  laboratórios e programas com escopo público
-- **Blue team** — detecção, triagem, honeypots e análise de logs
-- **Dados aplicados à segurança** — SQL e Python transformando log bruto
-  em decisão
-
-## `> arsenal`
+</td>
+<td width="28%" valign="top">
+<img src="assets/emblem.svg" alt="Emblema em preto e branco" width="100%"/>
+</td>
+</tr>
+</table>
 
 <div align="center">
-
-<img src="assets/arsenal-dark.svg" alt="Arsenal: Python, Linux, Bash, Docker, Git, MySQL, Java, Angular, VS Code, SQL, Power BI, Pentest, Bug Bounty e Blue Team" width="100%"/>
-
+<img src="assets/divider.svg" alt="" width="100%"/>
 </div>
 
-## `> projetos`
+`BEYOND THE CODE`
 
-| Projeto | Missão | Stack |
-|---|---|---|
-| [**security-log-analytics**](https://github.com/uffael/security-log-analytics) | Detectar força bruta, varreduras, SQLi e XSS em logs, com relatório JSON/CSV | Python |
-| [**bug-bounty-pentest-playbook**](https://github.com/uffael/bug-bounty-pentest-playbook) | Metodologia, checklists OWASP e modelos de relatório para testes autorizados | Markdown |
-| [**DataCenterOS**](https://github.com/uffael/DataCenterOS) | Painel de dados, rede e infraestrutura de data center | Python · Streamlit |
+### Leitor, filosofia e literatura
+
+Fora do terminal, leio literatura russa, filosofia e teologia, e gravo
+reflexões sobre fé e vida interior. A mesma atenção que uso para ler um
+livro difícil é a que uso para ler um log: paciência, método e nenhuma
+conclusão antes da evidência.
+
+<div align="center">
+<img src="assets/divider.svg" alt="" width="100%"/>
+</div>
+
+### Projetos
+
+- [**security-log-analytics**](https://github.com/uffael/security-log-analytics) — detecção de força bruta, varreduras, SQLi e XSS em logs, com relatório JSON/CSV · Python
+- [**bug-bounty-pentest-playbook**](https://github.com/uffael/bug-bounty-pentest-playbook) — metodologia, checklists OWASP e modelos de relatório para testes autorizados
+- [**DataCenterOS**](https://github.com/uffael/DataCenterOS) — painel de dados, rede e infraestrutura de data center · Python · Streamlit
+
+### Arsenal
 
 <div align="center">
 
-**Brasil** · Aberto a conectar com quem trabalha com segurança e dados.
+`Python` · `Linux` · `Bash` · `Docker` · `Git` · `SQL` · `MySQL` · `Java` · `Angular` · `Power BI`
 
-`> exit 0`
+**Pentest · Bug Bounty · Blue Team · Análise de Dados**
+
+Brasil
 
 </div>
