@@ -35,7 +35,7 @@ que ele vire incidente.
 
 <div align="center">
 
-<img src="assets/arsenal.svg" alt="Arsenal: Python, Linux, Bash, Docker, Git, MySQL, Java, Angular, VS Code, SQL, Power BI, Pentest, Bug Bounty e Blue Team" width="100%"/>
+<img src="assets/arsenal-dark.svg" alt="Arsenal: Python, Linux, Bash, Docker, Git, MySQL, Java, Angular, VS Code, SQL, Power BI, Pentest, Bug Bounty e Blue Team" width="100%"/>
 
 </div>
 
